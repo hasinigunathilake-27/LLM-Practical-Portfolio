@@ -1,0 +1,18 @@
+# Python environments
+rag_env/
+**/rag_env/
+
+# Generated vector databases
+chroma_db/
+**/chroma_db/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Local PDF documents (unless redistribution is permitted)
+documents/*.pdf
