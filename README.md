@@ -53,7 +53,7 @@ LLM-Practical-Portfolio/
 └── README.md
 ```
 
-*Note: The structure above is illustrative. The actual folders contain the relevant implementation files, notebooks, screenshots, and supporting materials for each laboratory.*
+Note: The structure above is illustrative. The actual folders contain the relevant implementation files, notebooks, screenshots, and supporting materials for each laboratory.
 
 ## 4. Technologies and Tools
 
