@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-ollama
+langchain-chroma
+chromadb
+ollama
+pyautogui
+pygetwindow
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
