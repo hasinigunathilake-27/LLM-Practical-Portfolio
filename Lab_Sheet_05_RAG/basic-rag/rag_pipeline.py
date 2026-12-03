@@ -8,8 +8,7 @@ LLM_MODEL = "llama3.2:3b"
 EMBEDDING_MODEL = "qwen3-embedding:0.6b"
 
 # ChromaDB location
-CHROMA_PATH = str(Path(__file__).resolve().parent / "chroma_db")
-
+CHROMA_PATH = str(Path(__file__).resolve().parent.parent / "chroma_db")
 
 def create_rag_components():
 
